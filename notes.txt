@@ -1,0 +1,75 @@
+what is object oriented programming ?
+
+-> type of programming technique where programming revolve around objects
+-> object - entity -> state/properties or behaviour
+-> increases readibility, and other things of the program.
+-> example : suppose an hero with some name (tekken (paul) with health(70))
+ also it has some lvl 'a'
+
+ so the above given example has some properties like name, health and lvl right
+
+ so an object has some behaviour and some properties
+
+ -> object - instance of an class.
+
+ access modifiers  (public, private, protected)
+
+ -> when you try to access the class directly without declearing it public it gives an error
+ -> the error is because of some issues that is by default they are private and cannot be accessed 
+
+
+public : can be accessed anywhere inside or outside the class
+
+private : can be accessed only inside the class
+
+for accessing any private class function we can use getter setter method
+
+
+-> padding in c++ = when we print sizeof an class or struct we might get some extra space than expected 
+                    this is because of padding where cpu uses some extra spaces bw data members for making memory access faster
+
+eg : #include <iostream>
+using namespace std;
+
+class Hero {
+public:
+    char level;   // 1 byte
+    int health;   // 4 bytes
+};
+
+int main() {
+    Hero h1;
+    cout << sizeof(h1) << endl;
+}
+
+-> static and dynamic allocation of a class
+
+eg (static allocation ) :
+ class hero{
+    int level;
+}
+int main(){
+    hero h1;
+}
+
+eg( dynamic allocation ): 
+class hero{
+    int level;
+}
+int main(){
+    hero *h = new hero; 
+}
+
+->concepts like constructor, parameterized constructor and copy constructor given in intro.cpp
+
+-> imp : deep copy and shallow copy
+
+
+->destructor : for deallocating the memory we use destructor
+
+note : for static allocation destructor is automatically called
+note  : for dynamic allocation destructor is needed to be called (delete name)
+
+-> static keyword : a keyword when used doesn't requires to create an object for accessing it
+
+-> static function : a static function can only be accessed or used by static keywords
